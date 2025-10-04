@@ -1,0 +1,211 @@
+{
+  "silogisme-10-358c8b60-29bb-4749-8ff3-033039e63ffd": {
+    "kategori": "silogisme",
+    "level": "10",
+    "total_soal": 10,
+    "durasi_menit": 9,
+    "soal_selesai": 1,
+    "benar": 1,
+    "salah": 1,
+    "status": "running",
+    "waktu_digunakan": 5
+  },
+  "silogisme-10-cc2ac4e7-f9e9-4d82-8b7c-44554a53375f": {
+    "kategori": "silogisme",
+    "level": "10",
+    "total_soal": 10,
+    "durasi_menit": 9,
+    "soal_selesai": 1,
+    "benar": 1,
+    "salah": 1,
+    "status": "running",
+    "waktu_digunakan": 31
+  },
+  "silogisme-10-a5996a0b-4f57-4b24-a86a-7e691b9d75a3": {
+    "kategori": "silogisme",
+    "level": "10",
+    "total_soal": 10,
+    "durasi_menit": 9,
+    "soal_selesai": 1,
+    "benar": 1,
+    "salah": 1,
+    "status": "running",
+    "waktu_digunakan": 33
+  },
+  "silogisme-60-358c8b60-29bb-4749-8ff3-033039e63ffd": {
+    "kategori": "silogisme",
+    "level": "60",
+    "total_soal": 60,
+    "durasi_menit": 54,
+    "soal_selesai": 0,
+    "benar": 0,
+    "salah": 0,
+    "status": "running",
+    "waktu_digunakan": 0
+  },
+  "silogisme-40-cc2ac4e7-f9e9-4d82-8b7c-44554a53375f": {
+    "kategori": "silogisme",
+    "level": "40",
+    "total_soal": 40,
+    "durasi_menit": 36,
+    "soal_selesai": 1,
+    "benar": 0,
+    "salah": 0,
+    "status": "running",
+    "waktu_digunakan": -2052
+  },
+  "analitis-40-a5996a0b-4f57-4b24-a86a-7e691b9d75a3": {
+    "kategori": "analitis",
+    "level": "40",
+    "total_soal": 40,
+    "durasi_menit": 36,
+    "soal_selesai": 0,
+    "benar": 0,
+    "salah": 0,
+    "status": "running",
+    "waktu_digunakan": 2
+  },
+  "analitis-20-a5996a0b-4f57-4b24-a86a-7e691b9d75a3": {
+    "kategori": "analitis",
+    "level": "20",
+    "total_soal": 20,
+    "durasi_menit": 18,
+    "soal_selesai": 0,
+    "benar": 0,
+    "salah": 0,
+    "status": "running",
+    "waktu_digunakan": -1053
+  },
+  "analitis-50-358c8b60-29bb-4749-8ff3-033039e63ffd": {
+    "kategori": "analitis",
+    "level": "50",
+    "total_soal": 50,
+    "durasi_menit": 45,
+    "soal_selesai": 0,
+    "benar": 0,
+    "salah": 0,
+    "status": "running",
+    "waktu_digunakan": -2652
+  },
+  "silogisme-30-a5996a0b-4f57-4b24-a86a-7e691b9d75a3": {
+    "kategori": "silogisme",
+    "level": "30",
+    "total_soal": 30,
+    "durasi_menit": 27,
+    "soal_selesai": 0,
+    "benar": 0,
+    "salah": 0,
+    "status": "running",
+    "waktu_digunakan": 1
+  },
+  "silogisme-80-a5996a0b-4f57-4b24-a86a-7e691b9d75a3": {
+    "kategori": "silogisme",
+    "level": "80",
+    "total_soal": 80,
+    "durasi_menit": 70,
+    "soal_selesai": 0,
+    "benar": 0,
+    "salah": 0,
+    "status": "running",
+    "waktu_digunakan": 1
+  },
+  "silogisme-70-a5996a0b-4f57-4b24-a86a-7e691b9d75a3": {
+    "kategori": "silogisme",
+    "level": "70",
+    "total_soal": 70,
+    "durasi_menit": 60,
+    "soal_selesai": 0,
+    "benar": 0,
+    "salah": 0,
+    "status": "running",
+    "waktu_digunakan": 1
+  },
+  "analitis-30-a5996a0b-4f57-4b24-a86a-7e691b9d75a3": {
+    "kategori": "analitis",
+    "level": "30",
+    "total_soal": 30,
+    "durasi_menit": 27,
+    "soal_selesai": 0,
+    "benar": 0,
+    "salah": 0,
+    "status": "running",
+    "waktu_digunakan": 3
+  },
+  "silogisme-20-a5996a0b-4f57-4b24-a86a-7e691b9d75a3": {
+    "kategori": "silogisme",
+    "level": "20",
+    "total_soal": 20,
+    "durasi_menit": 18,
+    "soal_selesai": 0,
+    "benar": 0,
+    "salah": 0,
+    "status": "running",
+    "waktu_digunakan": 13
+  },
+  "analitis-90-a5996a0b-4f57-4b24-a86a-7e691b9d75a3": {
+    "kategori": "analitis",
+    "level": "90",
+    "total_soal": 90,
+    "durasi_menit": 80,
+    "soal_selesai": 1,
+    "benar": 1,
+    "salah": 1,
+    "status": "running",
+    "waktu_digunakan": 71
+  },
+  "silogisme-20-358c8b60-29bb-4749-8ff3-033039e63ffd": {
+    "kategori": "silogisme",
+    "level": "20",
+    "total_soal": 20,
+    "durasi_menit": 18,
+    "soal_selesai": 0,
+    "benar": 0,
+    "salah": 0,
+    "status": "running",
+    "waktu_digunakan": 0
+  },
+  "analitis-10-358c8b60-29bb-4749-8ff3-033039e63ffd": {
+    "kategori": "analitis",
+    "level": "10",
+    "total_soal": 10,
+    "durasi_menit": 9,
+    "soal_selesai": 1,
+    "benar": 0,
+    "salah": 1,
+    "status": "running",
+    "waktu_digunakan": 0
+  },
+  "silogisme-10-0e11a338-c2a9-4e43-9b6b-3f02c4dfdb9d": {
+    "kategori": "silogisme",
+    "level": "10",
+    "total_soal": 10,
+    "durasi_menit": 9,
+    "soal_selesai": 1,
+    "benar": 1,
+    "salah": 1,
+    "status": "running",
+    "waktu_digunakan": 25
+  },
+  "silogisme-10-02ae6319-2b71-4712-bd57-dca0266e7f51": {
+    "kategori": "silogisme",
+    "level": "10",
+    "total_soal": 10,
+    "durasi_menit": 9,
+    "soal_selesai": 1,
+    "benar": 1,
+    "salah": 1,
+    "status": "running",
+    "waktu_digunakan": 5
+  },
+  "silogisme-10-5bc2039f-4241-4531-811f-833a621a6aee": {
+    "kategori": "silogisme",
+    "level": "10",
+    "total_soal": 10,
+    "durasi_menit": 9,
+    "soal_selesai": 1,
+    "benar": 1,
+    "salah": 1,
+    "status": "running",
+    "waktu_digunakan": 6
+  }
+}
